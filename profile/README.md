@@ -1,12 +1,62 @@
-## Hi there 👋
+# Sleep Care 365
 
-<!--
+개인 맞춤형 수면 케어 서비스를 제공하는 웹 기반 프로젝트로, EEG/웨어러블 데이터를 활용한 정밀 분석과 AI 기반 수면 코칭 기능을 포함합니다.
 
-**Here are some ideas to get you started:**
+## 🚀 프로젝트 개요
+Sleep Care 365는 사용자의 수면 데이터를 분석하여 시각화된 리포트와 맞춤형 개선 솔루션을 제공하는 수면 관리 플랫폼입니다.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## 🧩 주요 기능
+- **수면 데이터 업로드**  
+  EEG 또는 웨어러블 수면 데이터를 업로드하고 자동으로 분석에 필요한 형태로 구성합니다.
+
+- **수면 단계 분석**  
+  AI 모델을 통해 깨어 있음 / 얕은 수면 / 깊은 수면 / REM 등 수면 단계를 예측합니다.
+
+- **리포트 및 패턴 시각화**  
+  일간, 주간, 월간 수면 리포트를 자동 생성하고 수면 단계 비율과 패턴 변화를 시각화합니다.
+
+- **AI 수면 코치**  
+  분석된 데이터를 기반으로 수면 문제의 원인을 판단하고 개선 전략을 자동 추천합니다.  
+  또한 요약된 수면 일기를 자동으로 생성합니다.
+
+- **수면 목표 설정 및 달성률 제공**  
+  사용자가 설정한 수면 목표의 달성 여부를 분석하고 시각적으로 제공합니다.
+
+## 🏗️ 시스템 아키텍처
+- **프론트엔드:** React, HTML, CSS, JavaScript  
+- **백엔드:** FastAPI, REST API  
+- **예측 모델:** TensorFlow, Keras, NumPy  
+- **데이터베이스:** MySQL  
+- **AI 연동:** OpenAI API 기반 자동 수면 일기 및 코칭 생성
+
+## 🧠 AI 모델 동작 과정
+1. **입력 데이터 구성**  
+   EEG/EOG/웨어러블 데이터(30초 단위)
+2. **데이터 전처리**  
+   필요한 채널 선택, 정규화, 라벨링 수행
+3. **모델 구조**  
+   CNN 기반 특징 추출 + LSTM 기반 시계열 학습
+4. **출력 예측**  
+   6개 단계(W/N1/N2/N3/N4/REM) 분류
+
+## 🛠️ 4주 구현 계획
+### 1주차  
+- 프론트엔드 기본 구조 및 업로드 UI 개발  
+### 2주차  
+- FastAPI 서버 구축  
+- 전처리 파이프라인 구성  
+### 3주차  
+- 예측 모델 연동  
+- 리포트 UI & 예측 API 개발  
+### 4주차  
+- DB 연동  
+- 전체 기능 테스트 및 버그 수정  
+
+## 🌟 기대 효과
+- 개인 맞춤형 수면 개선 효과  
+- 데이터 기반의 정확한 분석  
+- 장기적으로 확장 가능한 수면 관리 플랫폼 제공  
+
+---
+
+**Team 6 — Sleep Care 365**
